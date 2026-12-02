@@ -1,152 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Personal homepage of David, an undergraduate student." />
-  <title>David | Personal Homepage</title>
-  <link rel="stylesheet" href="styles.css" />
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Edward's personal page on computing and learning.">
+<title>Edward / Home</title>
+<style>
+  * { box-sizing: border-box; }
+  html { background: #fffdf7; color: #282720; }
+  body { margin: 0; font: 17px/1.75 Georgia, 'Times New Roman', serif; }
+  header, main, footer { width: min(680px, calc(100% - 44px)); margin-inline: auto; }
+  header { padding-block: 32px 18px; border-bottom: 2px solid #302f27; display: flex; align-items: baseline; justify-content: space-between; gap: 15px; }
+  .wordmark { font: 700 17px/1.4 ui-monospace, Consolas, monospace; letter-spacing: -.04em; }
+  .tag { font: 12px/1.4 ui-monospace, Consolas, monospace; color: #6d685c; }
+  main { padding-block: 65px 42px; }
+  h1 { margin: 0 0 18px; font-size: clamp(42px, 9vw, 68px); line-height: 1.04; font-weight: 400; letter-spacing: -.045em; }
+  .intro { max-width: 570px; font-size: 21px; margin: 0 0 48px; }
+  section { border-top: 1px solid #d9d4c7; padding-top: 22px; }
+  h2 { font: 700 13px/1.5 ui-monospace, Consolas, monospace; text-transform: uppercase; letter-spacing: .09em; color: #80501e; margin: 0 0 12px; }
+  section p { margin: 0; }
+  .keywords { display: flex; gap: 8px 18px; flex-wrap: wrap; list-style: none; padding: 0; margin: 22px 0 0; }
+  .keywords li { font: 13px/1.5 ui-monospace, Consolas, monospace; color: #584d3d; border-bottom: 1px solid #c8b89d; padding-bottom: 5px; }
+  footer { padding-block: 17px 40px; border-top: 1px solid #d9d4c7; color: #6d685c; font: 12px/1.6 ui-monospace, Consolas, monospace; }
+  @media (max-width: 520px) { main { padding-top: 42px; } .intro { font-size: 19px; margin-bottom: 32px; } header { padding-top: 22px; } }
+</style>
 </head>
 <body>
-  <div class="site-shell">
-    <nav class="topbar">
-      <a class="brand" href="#">David</a>
-      <div class="nav-links">
-        <a href="#about">About</a>
-        <a href="#interests">Interests</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
-
-    <main>
-      <section class="hero">
-        <div class="hero-copy">
-          <p class="kicker">UNDERGRADUATE STUDENT</p>
-          <h1>Hello, I'm David.</h1>
-          <p class="lead">
-            I am an undergraduate student interested in computer science,
-            technology, and building useful things.
-          </p>
-          <div class="hero-actions">
-            <a class="button primary" href="mailto:david@stu.xhu.edu.cn">Contact Me</a>
-            <a class="button secondary" href="#projects">View Projects</a>
-          </div>
-        </div>
-
-        <aside class="profile-card">
-          <div class="monogram">D</div>
-          <div class="profile-meta">
-            <p class="label">Status</p>
-            <p>Undergraduate Student</p>
-          </div>
-          <div class="profile-meta">
-            <p class="label">Email</p>
-            <a href="mailto:david@stu.xhu.edu.cn">david@stu.xhu.edu.cn</a>
-          </div>
-          <div class="profile-meta">
-            <p class="label">Focus</p>
-            <p>Learning · Projects · Research</p>
-          </div>
-        </aside>
-      </section>
-
-      <section id="about" class="content-section split">
-        <div>
-          <p class="section-number">01</p>
-          <h2>About</h2>
-        </div>
-        <p class="section-text">
-          This website is a simple place to collect my academic interests,
-          personal projects, and contact information. I enjoy learning new
-          technologies and exploring practical ideas through coursework and
-          independent projects.
-        </p>
-      </section>
-
-      <section id="interests" class="content-section">
-        <div class="section-heading">
-          <div>
-            <p class="section-number">02</p>
-            <h2>Interests</h2>
-          </div>
-          <p>General areas I am interested in exploring.</p>
-        </div>
-
-        <div class="interest-grid">
-          <div class="interest-item">
-            <span>01</span>
-            <h3>Computer Science</h3>
-            <p>Programming, systems, algorithms, and problem solving.</p>
-          </div>
-          <div class="interest-item">
-            <span>02</span>
-            <h3>Artificial Intelligence</h3>
-            <p>Machine learning and intelligent software systems.</p>
-          </div>
-          <div class="interest-item">
-            <span>03</span>
-            <h3>Software Development</h3>
-            <p>Building reliable and useful applications.</p>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="content-section">
-        <div class="section-heading">
-          <div>
-            <p class="section-number">03</p>
-            <h2>Projects</h2>
-          </div>
-          <p>Placeholder entries that can be replaced later.</p>
-        </div>
-
-        <div class="project-list">
-          <article class="project-row">
-            <div>
-              <p class="project-type">COURSE / PERSONAL PROJECT</p>
-              <h3>Project One</h3>
-            </div>
-            <p>
-              Add a short description of a project here, including what it does
-              and what you learned from it.
-            </p>
-          </article>
-
-          <article class="project-row">
-            <div>
-              <p class="project-type">COURSE / PERSONAL PROJECT</p>
-              <h3>Project Two</h3>
-            </div>
-            <p>
-              Use this section for another project, research experience, or
-              technical activity in the future.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <section id="contact" class="contact-section">
-        <p class="section-number">04</p>
-        <h2>Get in touch.</h2>
-        <p>
-          The easiest way to reach me is by email.
-        </p>
-        <a class="email-link" href="mailto:david@stu.xhu.edu.cn">
-          david@stu.xhu.edu.cn
-        </a>
-      </section>
-    </main>
-
-    <footer>
-      <span>David</span>
-      <span>Personal Homepage</span>
-      <span id="year"></span>
-    </footer>
-  </div>
-
-  <script>
-    document.getElementById("year").textContent = new Date().getFullYear();
-  </script>
+<header><span class="wordmark">edward.</span><span class="tag">HOME / 01</span></header>
+<main>
+  <h1>Hi, I'm Edward.</h1>
+  <p class="intro">I'm studying a subject related to computer science and exploring how technology works.</p>
+  <section aria-labelledby="learning">
+    <h2 id="learning">What I'm learning</h2>
+    <p>I like exploring the fundamentals of computing, from writing code to understanding how software is put together.</p>
+    <ul class="keywords" aria-label="Topics">
+      <li>Software</li><li>Data structures</li><li>Computing fundamentals</li>
+    </ul>
+  </section>
+</main>
+<footer>Edward / A simple personal website</footer>
 </body>
 </html>

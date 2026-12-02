@@ -1,36 +1,13 @@
-# David Personal Homepage
+# edward.github.io
 
-A simple static personal homepage for an undergraduate student.
+Personal web space for Edward.
 
-## Files
+## Structure
 
-- `index.html`
-- `styles.css`
+| Path | Purpose |
+| --- | --- |
+| `index.html` | The entire site, including its layout and styles |
 
-## Deploy with GitHub Pages
+This is a self-contained page and can be hosted as-is on any static web host, including GitHub Pages. Edit the HTML file directly to change its text or design.
 
-You can use this template in any GitHub repository.
-
-If the GitHub username is `david`, create:
-
-`david.github.io`
-
-Otherwise, create a repository named:
-
-`<your-github-username>.github.io`
-
-Then upload `index.html` and `styles.css` to the repository root.
-
-If Pages is not enabled automatically:
-
-1. Open **Settings**
-2. Open **Pages**
-3. Select **Deploy from a branch**
-4. Choose `main`
-5. Choose `/ (root)`
-
-## Contact
-
-Email used on the page:
-
-`david@stu.xhu.edu.cn`
+No dependencies, external fonts, or JavaScript.
